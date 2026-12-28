@@ -196,6 +196,14 @@
   .goal-card h2 em { font-style: italic; color: var(--rust-deep); }
   .goal-card p { font-size: 1.15rem; font-weight: 600; color: #4A4238; }
 
+  /* ---------- Press & recognition ---------- */
+  #press { padding-top: 0; }
+  .press-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(280px, 100%), 1fr)); gap: 20px; }
+  .press-card { margin: 0; overflow: hidden; display: flex; flex-direction: column; }
+  .press-card a { display: block; }
+  .press-card img { width: 100%; aspect-ratio: 4 / 3; object-fit: contain; background: var(--paper); border-bottom: 2px solid var(--ink); }
+  .press-card figcaption { padding: 14px 18px 16px; font-family: var(--display); font-weight: 800; font-size: 1.08rem; line-height: 1.35; }
+
   /* ---------- Why ReadFlow: story + research ---------- */
   .why { background: var(--card); border-block: 2px solid var(--ink); }
   .why-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0; }
@@ -387,6 +395,97 @@
     .recog-head { align-items: flex-start; }
     .scroll-btns { display: none; }
   }
+
+  /* ---------- Phones: smaller type, tighter spacing ---------- */
+  @media (max-width: 560px) {
+    :root { --gutter: max(16px, env(safe-area-inset-left, 0px)); --radius-card: 18px; --lift: 0 4px 0 var(--ink); }
+    html { scroll-padding-top: 72px; }
+    body { font-size: 15px; line-height: 1.55; }
+    section { padding-block: 44px; }
+    .nav .wrap { min-height: 60px; }
+    .brand-mark { width: 38px; height: 38px; }
+    .brand-name { font-size: 1.2rem; }
+    .menu-btn { width: 42px; height: 42px; }
+
+    .hero { padding-block: 24px 36px; }
+    .hero-grid { row-gap: 14px; }
+    .hero-head, .hero-rest { gap: 14px; }
+    .hero h1 { font-size: clamp(1.85rem, 8vw, 2.4rem); }
+    .hero .badge { font-size: 0.6rem; }
+    .hero-logo { width: 68px; }
+    .hero-lead { font-size: 1rem; }
+    .btn { min-height: 46px; padding: 0 18px; font-size: 0.95rem; border-radius: 13px; }
+    .hero-ctas { gap: 12px; margin-top: 0; }
+    .stats { gap: 10px; margin-top: 24px; }
+    .stat { padding: 12px 14px; }
+    .stat-num { font-size: 1.6rem; }
+    .stat-label { font-size: 0.82rem; }
+
+    .section-head { gap: 8px; margin-bottom: 22px; }
+    .section-head h2, .goal-card h2, .closing-card h2, .join-aside h2, .why-col h2 { font-size: 1.6rem; }
+    .section-head p, .goal-card p, .join-aside p, .why-col p { font-size: 0.98rem; }
+
+    .goal { padding-block: 0 24px; }
+    .goal-card { padding: 22px 20px; gap: 12px; }
+    .recognition { padding-block: 0 44px; }
+    .recog-card { padding: 18px; gap: 18px; }
+    .recog-head { gap: 12px; }
+    .recog-head h2 { font-size: 1.15rem; }
+    .seal-icon { width: 42px; height: 42px; }
+    .seal-icon svg { width: 22px; height: 22px; }
+    .photo-frame .frame { height: auto; padding: 8px; }
+    .photo-frame img { max-height: 280px; }
+
+    .feature-grid { gap: 12px; }
+    .feature { display: grid; grid-template-columns: 38px minmax(0, 1fr); column-gap: 12px; row-gap: 2px; padding: 14px; align-content: start; }
+    .feature-icon { grid-row: span 2; width: 38px; height: 38px; margin: 0; border-radius: 11px; }
+    .feature-icon svg { width: 20px; height: 20px; }
+    .feature h3 { font-size: 1rem; }
+    .feature p { font-size: 0.86rem; }
+    .how-mini { margin-top: 18px; padding: 16px; gap: 16px; }
+    .how-mini-head h3 { font-size: 1.2rem; }
+    .steps { row-gap: 14px; }
+    .step { display: grid; grid-template-columns: 34px minmax(0, 1fr); column-gap: 12px; row-gap: 0; align-content: start; }
+    .step-num { grid-row: span 2; width: 34px; height: 34px; font-size: 0.95rem; }
+    .step h4 { margin: 0; font-size: 0.98rem; }
+    .step p { font-size: 0.86rem; }
+
+    .session-group + .session-group { margin-top: 24px; }
+    .group-head { margin-bottom: 6px; }
+    .group-title { font-size: 1.1rem; }
+    .group-meta, .group-caption { font-size: 0.85rem; }
+    .scroller { gap: 12px; padding-bottom: 14px; }
+    .photo-card { border-radius: 14px; }
+    .photo-card img { height: 170px; max-width: 80vw; }
+    .press-grid { gap: 14px; }
+    .press-card figcaption { padding: 10px 14px 12px; font-size: 0.98rem; }
+
+    .why-col { gap: 14px; }
+    .why-col + .why-col { padding-top: 24px; margin-top: 24px; }
+    .why-quote { font-size: 1.15rem; }
+    .skill { padding: 10px 12px; }
+    .skill-icon { width: 38px; height: 38px; }
+
+    .quote-card { width: 82vw; padding: 18px; gap: 14px; }
+    .quote-text { font-size: 0.92rem; line-height: 1.55; }
+    .member { width: 62vw; max-width: 230px; padding: 18px 16px; gap: 8px; }
+    .member .avatar { width: 96px; height: 96px; font-size: 1.6rem; }
+    .quote-who .avatar { width: 44px; height: 44px; flex: none; font-size: 0.95rem; }
+
+    form.join { padding: 18px; gap: 14px; }
+    .row-2 { gap: 14px; }
+    /* Inputs stay at 16px so iPhones don't zoom in when one is tapped. */
+    .field input, .field textarea, .field select { font-size: 16px; padding: 9px 12px; }
+    .field textarea { min-height: 100px; }
+    .role-options { gap: 8px; }
+    .role-option span { min-height: 40px; padding: 6px 12px; font-size: 0.86rem; }
+
+    .closing { padding-block: 36px 24px; }
+    .closing-card { padding: 22px 20px; gap: 18px; }
+    .socials { margin-top: 14px; gap: 10px; }
+    .social { min-height: 42px; font-size: 0.9rem; max-width: 100%; }
+    footer.site .wrap { font-size: 0.82rem; }
+  }
 </style>
 </head>
 <body>
@@ -431,6 +530,7 @@
     <ul class="nav-links" id="nav-links" hidden>
       <li><a href="#features">Features</a></li>
       <li><a href="#playlabs">PlayLabs</a></li>
+      <li id="nav-press" hidden><a href="#press">Press</a></li>
       <li><a href="#why">Why ReadFlow</a></li>
       <li><a href="#team">Team</a></li>
       <li><a href="#join">Join us</a></li>
@@ -557,6 +657,16 @@
     </div>
     <div id="playlabs-list">
       <div class="wrap"><p class="empty-note">Loading sessions…</p></div>
+    </div>
+  </section>
+
+  <!-- ===== Press & recognition (hidden until the first item is added) ===== -->
+  <section id="press" aria-labelledby="press-title" hidden>
+    <div class="wrap">
+      <div class="section-head">
+        <h2 id="press-title">Press &amp; recognition</h2>
+      </div>
+      <div class="press-grid" id="press-grid"></div>
     </div>
   </section>
 
@@ -827,6 +937,21 @@
     box.hidden = false;
   }
 
+  function renderPress(data) {
+    const section = document.getElementById('press');
+    const grid = document.getElementById('press-grid');
+    const items = (data && Array.isArray(data.items) ? data.items : []).filter(p => p && p.image);
+    grid.replaceChildren();
+    items.forEach(p => {
+      const img = el('img', { src: src(p.image), alt: p.title || 'ReadFlow press and recognition', loading: 'lazy', decoding: 'async' });
+      grid.append(el('figure', { class: 'card press-card' },
+        el('a', { href: src(p.image), target: '_blank', rel: 'noopener' }, img),
+        p.title && el('figcaption', { text: p.title })));
+    });
+    section.hidden = !items.length;
+    document.getElementById('nav-press').hidden = !items.length;
+  }
+
   function applySettings(s) {
     if (!s) return;
     if (s.logo && !['readflowlogo.jpeg', 'readflow-logo.png'].includes(s.logo)) document.getElementById('hero-logo-img').src = src(s.logo);
@@ -863,11 +988,12 @@
   }
   document.querySelectorAll('.scroll-btns').forEach(wireScroller);
 
-  Promise.all(['settings', 'recognition', 'playlabs', 'team', 'testimonials'].map(load))
-    .then(([settings, recognition, playlabs, team, testimonials]) => {
+  Promise.all(['settings', 'recognition', 'playlabs', 'team', 'testimonials', 'press'].map(load))
+    .then(([settings, recognition, playlabs, team, testimonials, press]) => {
       applySettings(settings);
       renderRecognition(recognition);
       renderPlaylabs(playlabs);
+      renderPress(press);
       renderTeam(team);
       renderVoices(testimonials);
       updateButtons(document.getElementById('team-track'));

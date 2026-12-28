@@ -4,7 +4,7 @@ The ReadFlow project page: one static `index.html`, served by GitHub Pages.
 
 ## Editing the site without code
 
-PlayLabs photos, team members, testimonials, the two recognition photos, and the
+PlayLabs photos, press and recognition items, team members, testimonials, the two recognition photos, and the
 numbers and links all live in `content/*.json`. You edit them in a web editor at
 **`/admin/`** on the live site, and every save goes live in about a minute.
 
@@ -22,6 +22,7 @@ numbers and links all live in `content/*.json`. You edit them in a web editor at
 2. Choose **Sign In Using Access Token** (not "Sign In with GitHub", which isn't set up) and paste your token. Your browser remembers it.
 3. Open **Website content** and pick what to change:
    - **ReadFlow PlayLabs**: add a session (title, school name, city, date, caption) and as many photos from it as you like. Each session gets its own sideways-scrolling row of photos. The newest goes first; drag to reorder.
+   - **Press & recognition**: add an image and a title. The section appears after PlayLabs once the first one is added.
    - **Team members**: add a photo, name and position, plus an optional bio and link. With no photo, the card shows initials.
    - **What others say**: add a quote, a name and who they are. The section appears on the page once the first one is added.
    - **Official recognition photos**: the two photos beside the Zilla Parishad recognition.
